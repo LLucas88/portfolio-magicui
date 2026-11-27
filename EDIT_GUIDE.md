@@ -1,6 +1,6 @@
 # 个人主页修改与自动部署指南
 
-本项目基于 [Magic UI Portfolio](https://github.com/magicuidesign/portfolio) 构建，已配置为 **GitHub 网页在线修改 + 腾讯云 EdgeOne Pages 自动部署** 工作流。
+本项目基于 [Magic UI Portfolio](https://github.com/magicuidesign/portfolio) 构建，已配置为 **GitHub 网页在线修改 + Cloudflare Pages / 腾讯云 EdgeOne Pages 自动部署** 工作流。
 
 ---
 
@@ -17,7 +17,7 @@
    - **项目展示**：`projects`
    - **黑客松/竞赛经历**：`hackathons`（如不需要可改为 `hackathons: []`）
 4. 修改完成后，点击右上角绿色的 **`Commit changes...`** 按钮提交保存。
-5. 保存后，**腾讯云 EdgeOne Pages** 会自动拉取最新代码并重新构建，通常 **1~2 分钟** 后线上页面自动更新。
+5. 保存后，**Cloudflare Pages** 和 **腾讯云 EdgeOne Pages** 都会自动拉取 `main` 分支最新代码并重新构建，通常 **1~2 分钟** 后线上页面自动更新。
 
 > 💡 **修改注意事项**：请保留原有的英文双引号 `""`、逗号 `,` 和括号 `[]` / `{}`，不要误删结构符号。
 
