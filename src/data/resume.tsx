@@ -12,17 +12,39 @@ import { Kubernetes } from "@/components/ui/svgs/kubernetes";
 import { Java } from "@/components/ui/svgs/java";
 import { Csharp } from "@/components/ui/svgs/csharp";
 
+/**
+ * ============================================================================
+ * 个人主页核心配置文件（只需修改这个文件，即可更新网站上的几乎全部内容）
+ *
+ * 【在 GitHub 网页端一键修改教程】
+ * 1. 点击本文件右上角的铅笔图标（Edit this file）
+ * 2. 直接修改下方引号 "" 里的文字或链接（注意保留英文引号和逗号）
+ * 3. 修改后点击右上角绿色的 "Commit changes..." 保存
+ * 4. 约 1 分钟后，腾讯云 EdgeOne Pages 会自动构建并上线最新页面！
+ *
+ * 【如何更换头像或图片】
+ * 1. 先在 GitHub 仓库的 `public/` 文件夹上传你的图片（例如 `avatar.png`）
+ * 2. 再把下方对应的路径改成 `"/avatar.png"` 即可
+ * ============================================================================
+ */
 export const DATA = {
+  // 【1. 基本信息】姓名与缩写（左上角头像占位/SEO 标题会用到）
   name: "Dillion Verma",
   initials: "DV",
+  // 网站访问地址（绑定自定义域名后建议改成你的域名，如 "https://example.com"）
   url: "https://dillion.io",
+  // 所在城市与地图链接
   location: "San Francisco, CA",
   locationLink: "https://www.google.com/maps/place/sanfrancisco",
+  // 首页大标题下方的简短个人介绍（1-2句话）
   description:
     "Software Engineer turned Entrepreneur. I love building things and helping people. Very active on Twitter.",
+  // 【2. 关于我 (About)】支持 Markdown 链接语法 [显示文字](链接)
   summary:
     "At the end of 2022, I quit my job as a software engineer to go fulltime into building and scaling my own SaaS businesses. In the past, [I pursued a double degree in computer science and business](/#education), [interned at big tech companies in Silicon Valley](https://www.youtube.com/watch?v=d-LJ2e5qKdE), and [competed in over 21 hackathons for fun](/#hackathons). I also had the pleasure of being a part of the first ever in-person cohort of buildspace called [buildspace sf1](https://buildspace.so/sf1).",
+  // 个人头像路径（把头像放到 public/ 文件夹中，这里写 "/你的头像文件名.png"）
   avatarUrl: "/me.png",
+  // 【3. 技能栈 (Skills)】可增删技能，icon 对应上方导入的图标组件
   skills: [
     { name: "React", icon: ReactLight },
     { name: "Next.js", icon: NextjsIconDark },
@@ -36,10 +58,12 @@ export const DATA = {
     { name: "Java", icon: Java },
     { name: "C++", icon: Csharp },
   ],
+  // 【4. 底部悬浮导航栏】页面入口链接
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
     { href: "/blog", icon: NotebookIcon, label: "Blog" },
   ],
+  // 【5. 联系方式与社交链接】navbar: true 表示显示在底部悬浮栏中
   contact: {
     email: "hello@example.com",
     tel: "+123456789",
@@ -81,6 +105,7 @@ export const DATA = {
     },
   },
 
+  // 【6. 工作经历 (Work Experience)】按从新到旧排列，不需要的项目可整段删掉
   work: [
     {
       company: "Atomic Finance",
@@ -155,6 +180,7 @@ export const DATA = {
         "Designed and implemented a robust password encryption and browser cookie storage system in Ruby on Rails. Leveraged the Yahoo finance API to develop the dividend.com equity screener",
     },
   ],
+  // 【7. 教育经历 (Education)】
   education: [
     {
       school: "Buildspace",
@@ -189,6 +215,7 @@ export const DATA = {
       end: "2016",
     },
   ],
+  // 【8. 作品与项目展示 (Projects)】image 填 "/图片名.png"，video 填视频链接（可留空 ""）
   projects: [
     {
       title: "Chat Collect",
@@ -313,6 +340,7 @@ export const DATA = {
         "https://pub-83c5db439b40468498f97946200806f7.r2.dev/automatic-chat.mp4",
     },
   ],
+  // 【9. 竞赛 / 黑客松经历 (Hackathons)】如果不展示这部分，可保留空数组 hackathons: []
   hackathons: [
     {
       title: "Hack Western 5",
